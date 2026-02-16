@@ -1,7 +1,5 @@
 # Timer App (React Native)
 
-React Native stopwatch app built with Expo and TypeScript.
-
 ## Features
 
 - Start timer
@@ -26,4 +24,4 @@ npm run android
 npm run ios
 npm run web
 ```
-"# timerapp" 
+
